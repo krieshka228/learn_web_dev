@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbershop — выбор даты и времени</title>
+  <link rel="stylesheet" href="/src/index.css">
+</head>
+<body class="page"><div id="root"></div>
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="#">BARBER<span class="logo__dot">.</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#">Услуги</a>
+        <a class="nav__link nav__link--active" href="#">Запись</a>
+        <a class="nav__link" href="#">Мастера</a>
+        <a class="nav__link" href="#">Контакты</a>
+      </nav>
+      <a class="btn btn--ghost" href="tel:+79990000000">+7 999 000-00-00</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="booking">
+      <div class="booking__header">
+        <p class="booking__step">Шаг 2 из 3</p>
+        <h1 class="booking__title">Выберите дату и время</h1>
+        <p class="booking__subtitle">Вы записываетесь на <strong>стрижку</strong> к мастеру <strong>Андрею</strong></p>
+      </div>
+
+      <div class="booking__content">
+        <section class="calendar" aria-labelledby="calendar-title">
+          <div class="calendar__toolbar">
+            <button class="calendar__nav" id="prevMonth" type="button" aria-label="Предыдущий месяц">‹</button>
+            <h2 class="calendar__label" id="calendarTitle">Месяц</h2>
+            <button class="calendar__nav" id="nextMonth" type="button" aria-label="Следующий месяц">›</button>
+          </div>
+
+          <div class="calendar__weekdays" aria-hidden="true">
+            <span class="calendar__weekday">пн</span>
+            <span class="calendar__weekday">вт</span>
+            <span class="calendar__weekday">ср</span>
+            <span class="calendar__weekday">чт</span>
+            <span class="calendar__weekday">пт</span>
+            <span class="calendar__weekday">сб</span>
+            <span class="calendar__weekday">вс</span>
+          </div>
+
+          <div class="calendar__grid" id="calendarGrid" role="group" aria-label="Календарь"></div>
+        </section>
+
+        <section class="times" aria-labelledby="times-title">
+          <h2 class="times__title" id="times-title">Свободное время</h2>
+          <div class="times__grid" id="slotsGrid" role="group" aria-label="Свободные слоты времени"></div>
+          <p class="times__hint">Занятые слоты выделены серым</p>
+        </section>
+      </div>
+
+      <div class="booking__footer">
+        <a class="btn btn--ghost" href="#">← Назад</a>
+        <button class="btn btn--primary" id="nextStep" type="button">Далее</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="summary" id="summary" aria-live="polite">
+    <div class="summary__inner">
+      <div class="summary__info">
+        <span class="summary__caption">Ваша запись</span>
+        <span class="summary__date" id="summaryDate">Выберите дату</span>
+        <span class="summary__time" id="summaryTime">Выберите время</span>
+      </div>
+      <button class="btn btn--primary summary__action" id="summaryAction" type="button">Подтвердить</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 Barbershop, ул. Примерная, 1</p>
+  </footer>
+
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
+

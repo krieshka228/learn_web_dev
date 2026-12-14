@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbershop — выбор даты и времени</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="#">BARBER<span class="logo__dot">.</span></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#">Услуги</a>
+        <a class="nav__link nav__link--active" href="#">Запись</a>
+        <a class="nav__link" href="#">Мастера</a>
+        <a class="nav__link" href="#">Контакты</a>
+      </nav>
+      <a class="btn btn--ghost" href="tel:+79990000000">+7 999 000-00-00</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="booking">
+      <div class="booking__header">
+        <p class="booking__step">Шаг 2 из 3</p>
+        <h1 class="booking__title">Выберите дату и время</h1>
+        <p class="booking__subtitle">Вы записываетесь на <strong>стрижку</strong> к мастеру <strong>Андрею</strong></p>
+      </div>
+
+      <div class="booking__content">
+        <section class="calendar">
+          <div class="calendar__week">
+            <h2 class="calendar__label">Июнь 2026</h2>
+            <div class="calendar__days-row" role="group" aria-label="Дни недели">
+              <button class="day" type="button" aria-label="Понедельник, 8 июня, не выбрано" disabled>
+                <span class="day__date">8</span>
+                <span class="day__weekday">пн</span>
+              </button>
+              <button class="day" type="button" aria-label="Вторник, 9 июня, выбрано">
+                <span class="day__date">9</span>
+                <span class="day__weekday">вт</span>
+              </button>
+              <button class="day day--active" type="button" aria-label="Среда, 10 июня, выбран">
+                <span class="day__date">10</span>
+                <span class="day__weekday">ср</span>
+              </button>
+              <button class="day" type="button" aria-label="Четверг, 11 июня, не выбрано">
+                <span class="day__date">11</span>
+                <span class="day__weekday">чт</span>
+              </button>
+              <button class="day" type="button" aria-label="Пятница, 12 июня, не выбрано">
+                <span class="day__date">12</span>
+                <span class="day__weekday">пт</span>
+              </button>
+              <button class="day" type="button" aria-label="Суббота, 13 июня, не выбрано">
+                <span class="day__date">13</span>
+                <span class="day__weekday">сб</span>
+              </button>
+              <button class="day" type="button" aria-label="Воскресенье, 14 июня, не выбрано">
+                <span class="day__date">14</span>
+                <span class="day__weekday">вс</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="times" aria-labelledby="times-title">
+          <h2 class="times__title" id="times-title">Свободное время на 10 июня</h2>
+          <div class="times__grid" role="group" aria-label="Свободные слоты времени">
+            <button class="slot" type="button">09:00</button>
+            <button class="slot" type="button">09:40</button>
+            <button class="slot slot--active" type="button">10:20</button>
+            <button class="slot" type="button">11:00</button>
+            <button class="slot" type="button">11:40</button>
+            <button class="slot" type="button" disabled>12:20</button>
+            <button class="slot" type="button">13:00</button>
+            <button class="slot" type="button">13:40</button>
+            <button class="slot" type="button">15:00</button>
+            <button class="slot" type="button">15:40</button>
+            <button class="slot" type="button">16:20</button>
+            <button class="slot slot--busy" type="button" disabled>17:00</button>
+          </div>
+          <p class="times__hint">Занятые слоты выделены серым</p>
+        </section>
+      </div>
+
+      <div class="booking__footer">
+        <a class="btn btn--ghost" href="#">← Назад</a>
+        <a class="btn btn--primary" href="#">Далее</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Barbershop, ул. Примерная, 1</p>
+  </footer>
+</body>
+</html>
